@@ -10,10 +10,11 @@ Make sure you understand Twitters rules for using their API, if you do not follo
 Now that we have our app, we have keys associated with the app.
 
 Key Setup
-consumer_key — Find this in your app page under the “Keys and Access Tokens”
-consumer_secret — Right under consumer_key in the “Keys and Access Tokens” tab
-access_token_key — You will need to click the “generate tokens” button to get this
-access_token_secret — Also available after “generate tokens” is pressed
+* consumer_key — Find this in your app page under the “Keys and Access Tokens”
+* consumer_secret — Right under consumer_key in the “Keys and Access Tokens” tab
+* access_token_key — You will need to click the “generate tokens” button to get this
+* access_token_secret — Also available after “generate tokens” is pressed
+
 We will plug those specific keys into our function below
 `import twitter, re, datetime, pandas as pd
 class twitterminer():
