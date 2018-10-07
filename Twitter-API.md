@@ -16,8 +16,6 @@ Key Setup
 * access_token_secret — Also available after “generate tokens” is pressed
 
 We will plug those specific keys into our function below
-
-`
 import twitter, re, datetime, pandas as pd
 class twitterminer():
 request_limit   =   20    
@@ -62,7 +60,7 @@ mined = {
             
             data.append(mined)
             
-        return data`
+        return data
 
 We then need to instantiate our class to be able to use our functions above.
 `mine = twitterminer()`
