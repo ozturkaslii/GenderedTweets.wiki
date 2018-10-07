@@ -15,7 +15,10 @@ Key Setup
 * access_token_key — You will need to click the “generate tokens” button to get this
 * access_token_secret — Also available after “generate tokens” is pressed
 
-We will plug those specific keys into our function below
+We will plug those specific keys into our function below:
+
+***
+
 import twitter, re, datetime, pandas as pd
 class twitterminer():
 request_limit   =   20    
