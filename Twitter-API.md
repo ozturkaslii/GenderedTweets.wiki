@@ -15,7 +15,3 @@ Key Setup
 * access_token_key — You will need to click the “generate tokens” button to get this
 * access_token_secret — Also available after “generate tokens” is pressed
 
-We will plug those specific keys into our function. Then we need to instantiate our class to be able to use our functions above:
-
-`mine = twitterminer()`
-
