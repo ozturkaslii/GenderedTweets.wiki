@@ -1,4 +1,4 @@
-#Functional Requirements
+# Functional Requirements
      1. This project must use Twitter API
         1.1. The query must be done for sexist keywords and/or hashtags
              1.1.1. Keywords/Hashtags should be selected.
@@ -11,7 +11,7 @@
         4.1. Tweets should be filtered according to their location info
              4.1.1. If there is a tweet which has null location, it should be eliminated for this task.
 
-#Non-Functional Requirements
+# Non-Functional Requirements
      1. This project must analyze English tweets.
      2. This project must be user friendly
 
