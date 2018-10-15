@@ -1,3 +1,3 @@
-You can find the mockup [here](https://wireframe.cc/mjjh0q)
+You can find the mockup [here](https://wireframe.cc/pro/pp/aff7218bf199007)
 
-![Homepage mockup](https://wireframe.cc/mjjh0q)
+![Homepage mockup](https://wireframe.cc/pro/pp/aff7218bf199007)
