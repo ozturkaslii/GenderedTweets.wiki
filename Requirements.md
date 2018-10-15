@@ -8,7 +8,7 @@
      3. This project must run sentiment analysis for only "woman" and "man" keywords
         3.1. For "woman" and "man" keywords, a chart must be used to show which keyword was 
              used in a positive manner.
-     4. This project must be able group keywords according to location
+     4. This project must be able to group keywords according to location
         4.1. Tweets should be filtered according to their location info
              4.1.1. If there is a tweet which has null location, it should be 
                     eliminated for this task.
