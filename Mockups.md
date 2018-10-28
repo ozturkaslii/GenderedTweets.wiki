@@ -1,3 +1,5 @@
-You can find the mockup [here](https://wireframe.cc/pro/pp/aff7218bf199007)
+[Login Page](https://github.com/ozturkaslii/GenderedTweets/blob/master/LoginPage.png)
 
-![Homepage mockup](https://wireframe.cc/pro/pp/aff7218bf199007)
+[Home Page](https://github.com/ozturkaslii/GenderedTweets/blob/master/Home.png)
+
+[Analysis Page](https://github.com/ozturkaslii/GenderedTweets/blob/master/Woman_Man.png)
