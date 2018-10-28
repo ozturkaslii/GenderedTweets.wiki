@@ -4,11 +4,12 @@
         1.2. The user shall be able to get tweets within the specified date range
 
      2. The user shall be to analyze frequency of words
-        2.1. The user shall be able to do frequency analysis with keywords which are used for querying
+        2.1. The user shall be able to do frequency analysis with keywords which are used 
+             for querying
 
      3. The user shall be to run sentiment analysis for only "woman" and "man" keywords
-        3.1. For "woman" and "man" keywords, the user shall be able to see a chart to analyze which keyword was 
-             used in a positive manner.
+        3.1. For "woman" and "man" keywords, the user shall be able to see a chart to analyze 
+             which keyword was used in a positive manner.
 
      4. The user shall be to group keywords according to location
         4.1. The user shall be able to filter tweets according to their location info
