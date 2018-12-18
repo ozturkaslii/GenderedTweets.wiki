@@ -1,18 +1,20 @@
 ## Functional Requirements
-     1. The user shall be to query tweets.
-        1.1. The user shall be able to query for sexist keywords and/or hashtags
-        1.2. The user shall be able to get tweets within the specified date range
+     1. The user shall be able to login to system.
 
-     2. The user shall be to analyze frequency of words
-        2.1. The user shall be able to do frequency analysis with keywords which are used 
+     2. The user shall be to query tweets.
+        2.1. The user shall be able to query for sexist keywords and/or hashtags
+        2.2. The user shall be able to get tweets within the specified date range
+
+     3. The user shall be to analyze frequency of words
+        3.1. The user shall be able to do frequency analysis with keywords which are used 
              for querying
 
-     3. The user shall be to run sentiment analysis for only "woman" and "man" keywords
-        3.1. For "woman" and "man" keywords, the user shall be able to see a chart to analyze 
+     4. The user shall be to run sentiment analysis for only "woman" and "man" keywords
+        4.1. For "woman" and "man" keywords, the user shall be able to see a chart to analyze 
              which keyword was used in a positive manner.
 
-     4. The user shall be to group keywords according to location
-        4.1. The user shall be able to filter tweets according to their location info
+     5. The user shall be to group keywords according to location
+        5.1. The user shall be able to filter tweets according to their location info
 
 ## Non-Functional Requirements
      1. The system shall be able to use Twitter API to collect data
